@@ -2,7 +2,7 @@
 L'installation de Webstorm à été faite depuis le compte JetBrains ayant une licence étudiant, mais Webstorm peut être utilisé gratuitement.  
 Durant l'installation, vous pouvez cocher l'option permettant d'avoir un raccourcis sur le bureau si vous le souhaitez, les autres options proposées durant l'installation peuvent être ignorées.  
 # Git
-Pour installer Git, il suffit d'accéder au site [git-scm.com](https://git-scm.com/) et d'installer la version 2.51.0. Même si une nouvelle version existe, il est préférable d'utiliser une version ultérieur. **Attention, sur le site la versions indiquer est la 2.51.0, une fois qu'on clique pour la télécharger, la version change et est 2.50.1, installez celle-ci.**  
+Pour installer Git, il suffit d'accéder au site [git-scm.com](https://git-scm.com/) et d'installer la version 2.51.0. Même si une nouvelle version existe, il est préférable d'utiliser une version ultérieur.  
 Pour vérifier, vous pouvez utiliser la commande git -v, ce qui indiquera la version de git que vous venez d'installer.  
 <img width="258" height="54" alt="Capture d'écran 2025-08-19 094732" src="https://github.com/user-attachments/assets/e88fb503-b148-4c45-a8ea-4f0a8cb1fa3a" />
 # Node.js et Npm
