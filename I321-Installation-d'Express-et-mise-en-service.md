@@ -44,4 +44,19 @@ Une fois la commande terminée, votre projet devrait avoir une infrastructure di
     ├── index.pug
     └── layout.pug
 ```
-Maintenant, pour lancer notre projet, nous n'utiliserons plus `node app.js` mais `npm start`.
+Nous allons modifier cette structure de base pour l'adapter à nos besoins.
+```
+.
+├── app.js
+├── package.json
+├── routes
+│   ├── index.js
+│   └── users.js
+├── controllers
+|   └── usersController.js
+├── middleware
+|   └── errorHandler.js
+├── models
+└── .env
+```
+Nous voulons arriver à un résultat proche de celui-ci, cette infrastructure sera modifiée par la suite, mais nous avons déjà une bonne base.
