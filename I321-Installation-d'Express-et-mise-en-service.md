@@ -51,12 +51,13 @@ Nous allons modifier cette structure de base pour l'adapter à nos besoins.
 ├── package.json
 ├── routes
 │   ├── index.js
-│   └── users.js
+│   └── pizzas.js
 ├── controllers
-|   └── usersController.js
+|   ├── pizzasController.js
+|   └── ingredientsController.js
 ├── middleware
 |   └── errorHandler.js
 ├── models
 └── .env
 ```
-Nous voulons arriver à un résultat proche de celui-ci, cette infrastructure sera modifiée par la suite, mais nous avons déjà une bonne base.
+Nous voulons arriver à un résultat proche de celui-ci, cette infrastructure sera modifiée par la suite, mais nous avons déjà une bonne base. Pour notre projet, nous gérons un menu de pizzas.
